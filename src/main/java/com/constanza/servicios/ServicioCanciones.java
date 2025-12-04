@@ -32,4 +32,8 @@ public class ServicioCanciones {
         return repoCanciones.save(cancion);
     }
 
+    // Elimina la canción de la base de datos dado el id
+    public void eliminaCancion(Long id){
+        this.repoCanciones.deleteById(id);
+    }
 }

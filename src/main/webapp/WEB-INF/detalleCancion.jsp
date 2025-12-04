@@ -21,6 +21,15 @@
 	</form>
 
 	<br>
+	<!--Boton para eliminar canción-->
+	<form action="/canciones/eliminar/${cancion.id}" method="POST">
+		<input type="hidden" name="_method" value="DELETE"/>
+		<button>Eliminar canción</button>
+	</form>
+
+
+
+	<br>
 	<a href="/canciones">Volver a la lista de canciones</a>
 
 	

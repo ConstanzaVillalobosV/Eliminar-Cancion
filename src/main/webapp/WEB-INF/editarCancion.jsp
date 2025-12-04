@@ -14,6 +14,7 @@
 <h1>Editar Canción</h1>
 
 <form:form method="POST" action="/canciones/procesa/editar/${cancion.id}" modelAttribute="cancion">
+    <input type="hidden" name="_method" value="PUT"/>
 
     <form:label path="titulo">Título:</form:label>
     <form:input path="titulo"/>
@@ -41,12 +42,11 @@
     <br><br>
 
     <button type="submit">Actualizar Canción</button>
-
 </form:form>
 
 <br>
-
 <a href="/canciones">Volver a lista de canciones</a>
+
 
 </body>
 </html>
